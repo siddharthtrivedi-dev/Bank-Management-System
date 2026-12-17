@@ -1,4 +1,3 @@
-
 CREATE DATABASE bankSystem;
 
 USE bankSystem;
